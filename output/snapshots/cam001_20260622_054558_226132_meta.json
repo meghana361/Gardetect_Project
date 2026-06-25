@@ -1,0 +1,10 @@
+{
+  "camera_id": "cam001",
+  "timestamp": "2026-06-22T05:45:58.226132+00:00",
+  "confidence": 0.82,
+  "detection_count": 1,
+  "location_name": "Bangarappa Nagara, Bengaluru",
+  "risk_score": 62.83,
+  "severity": "CRITICAL",
+  "snapshot_path": "/home/meghana/GarDetect_Fixed (2)/Gardetect/src/utils/../../../output/snapshots/cam001_20260622_054558_226132.jpg"
+}

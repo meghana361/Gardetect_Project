@@ -1,0 +1,17 @@
+{
+  "cameras": [
+    {"camera_id":"CAM_001","name":"MG Road Junction","latitude":12.9751,"longitude":77.6097,"location_name":"MG Road, Bengaluru","zone":"Zone A - Central","source":"rtsp://admin:admin@192.168.1.101:554/stream","active":true},
+    {"camera_id":"CAM_002","name":"KR Market Gate","latitude":12.9634,"longitude":77.5855,"location_name":"KR Market, Bengaluru","zone":"Zone B - Market","source":"rtsp://admin:admin@192.168.1.102:554/stream","active":true},
+    {"camera_id":"CAM_003","name":"Indiranagar 100ft Rd","latitude":12.9784,"longitude":77.6408,"location_name":"Indiranagar, Bengaluru","zone":"Zone C - East","source":"rtsp://admin:admin@192.168.1.103:554/stream","active":true}
+  ],
+  "settings":{
+    "black_spot_threshold":5,"frame_skip":3,
+    "snapshot_interval_seconds":10,"alert_cooldown_seconds":300,
+    "confidence_threshold":0.45,
+    "risk_weights":{"coverage":0.50,"region_count":0.25,"persistence":0.15,"confidence":0.10},
+    "risk_saturation":{"max_regions":8,"saturation_coverage_pct":50,"max_persistence_seconds":1800},
+    "black_spot_risk_threshold":70.0,
+    "black_spot_coverage_threshold":35.0,
+    "persistent_high_risk_minutes":15
+  }
+}

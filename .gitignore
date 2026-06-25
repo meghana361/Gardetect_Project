@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+Gardetect/venv/
+
+# YOLO outputs
+runs/
+
+# Models
+*.pt
+*.pth
+
+# Dataset
+dataset/
+datasets/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
